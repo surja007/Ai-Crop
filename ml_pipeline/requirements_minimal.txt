@@ -1,0 +1,38 @@
+# Minimal requirements for CropGuard AI ML Pipeline
+# Compatible with most Python 3.8+ environments
+
+# Core ML Libraries
+tensorflow
+torch
+torchvision
+scikit-learn
+numpy
+pandas
+
+# Image Processing
+opencv-python
+Pillow
+albumentations
+
+# Data Handling
+kaggle
+requests
+tqdm
+
+# Visualization
+matplotlib
+seaborn
+
+# Model Optimization
+tensorboard
+wandb
+
+# Deployment
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# Utilities
+python-dotenv
+pyyaml
